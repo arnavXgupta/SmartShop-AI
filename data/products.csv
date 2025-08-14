@@ -1,0 +1,11 @@
+product_id,name,category,price,dietary_tags,store_location,eco_score
+101,Gluten-Free Granola Bars,Snacks,4.99,gluten-free|vegan,Aisle 3,8
+102,Organic Apples,Fruits,3.49,vegan|organic,Produce,9
+103,Chicken Breast,Meat,7.99,protein-rich,Meat Section,4
+104,Tofu,Plant-based,2.99,vegan|protein-rich,Cold Section,10
+105,Almond Milk,Dairy Alternatives,3.79,dairy-free|vegan,Cold Section,9
+106,Beef Jerky,Snacks,5.99,high-protein,Aisle 6,3
+107,Whole Wheat Bread,Bakery,2.49,vegan|high-fiber,Bakery,6
+108,Salmon Fillet,Meat,9.99,omega-3-rich,Seafood Section,4
+109,Greek Yogurt,Dairy,1.99,protein-rich|vegetarian,Cold Section,5
+110,Bamboo Toothbrush,Personal Care,3.49,eco-friendly,Bath Aisle,10
